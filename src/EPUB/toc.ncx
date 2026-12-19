@@ -1,0 +1,542 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+  <head>
+    <meta content="20261219150537" name="dtb:uid"/>
+    <meta content="0" name="dtb:depth"/>
+    <meta content="0" name="dtb:totalPageCount"/>
+    <meta content="0" name="dtb:maxPageNumber"/>
+  </head>
+  <docTitle>
+    <text>बयासी भजन</text>
+  </docTitle>
+  <navMap>
+    <navPoint id="chapter_0">
+      <navLabel>
+        <text>आवरण पृष्ठ</text>
+      </navLabel>
+      <content src="text/coverpage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_1">
+      <navLabel>
+        <text>शीर्षक पृष्ठ</text>
+      </navLabel>
+      <content src="text/titlepage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_2">
+      <navLabel>
+        <text>प्रतिलिपि अधिकार पृष्ठ</text>
+      </navLabel>
+      <content src="text/copyrightpage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_3">
+      <navLabel>
+        <text>विषयसूची</text>
+      </navLabel>
+      <content src="text/tocpage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_4">
+      <navLabel>
+        <text>समर्पण</text>
+      </navLabel>
+      <content src="text/samarpana.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_5">
+      <navLabel>
+        <text>भूमिका</text>
+      </navLabel>
+      <content src="text/bhumika.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_6">
+      <navLabel>
+        <text>मृत्युसित म किन डराउँछु</text>
+      </navLabel>
+      <content src="text/mrrityusita-ma-kina-darauchu.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_7">
+      <navLabel>
+        <text>रूप बनी कृष्ण नैनभित्र छन्</text>
+      </navLabel>
+      <content src="text/rupa-bani-krrishna-nainabhitra-chan.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_8">
+      <navLabel>
+        <text>नवधा भक्ति गर्नू</text>
+      </navLabel>
+      <content src="text/navadha-bhakti-garnu.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_9">
+      <navLabel>
+        <text>सब परमेश्वरका रूप</text>
+      </navLabel>
+      <content src="text/saba-parameshvaraka-rupa.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_10">
+      <navLabel>
+        <text>सब मैले हरिलाइ चढाएँ</text>
+      </navLabel>
+      <content src="text/saba-maile-harilai-chadhae.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_11">
+      <navLabel>
+        <text>अनुराग छाडी विराग लिनुपर्छ</text>
+      </navLabel>
+      <content src="text/anuraga-chadi-viraga-linuparcha.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_12">
+      <navLabel>
+        <text>जसले आफ्नो घटलाइ चिन्यो</text>
+      </navLabel>
+      <content src="text/jasale-aphno-ghatalai-chinyo.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_13">
+      <navLabel>
+        <text>नामभने संसार, तर छ यो निःसार</text>
+      </navLabel>
+      <content src="text/namabhane-sansara-tara-cha-yo-nihsara.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_14">
+      <navLabel>
+        <text>भरिया ! अब ता आँखा खोल्</text>
+      </navLabel>
+      <content src="text/bhariya-aba-ta-akha-khol.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_15">
+      <navLabel>
+        <text>प्रभु नै देख्छु मरुथलमा</text>
+      </navLabel>
+      <content src="text/prabhu-nai-dekhchu-maruthalama.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_16">
+      <navLabel>
+        <text>मोहन ! मोह रहेछ अपार</text>
+      </navLabel>
+      <content src="text/mohana-moha-rahecha-apara.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_17">
+      <navLabel>
+        <text>भोजन, जनको जीवन होइन</text>
+      </navLabel>
+      <content src="text/bhojana-janako-jivana-hoina.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_18">
+      <navLabel>
+        <text>अब ता साँझ पर्‍यो</text>
+      </navLabel>
+      <content src="text/aba-ta-sajha-paryo.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_19">
+      <navLabel>
+        <text>सपनामा हरि आए</text>
+      </navLabel>
+      <content src="text/sapanama-hari-ae.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_20">
+      <navLabel>
+        <text>तन जोगी के जोगी ! भाइ</text>
+      </navLabel>
+      <content src="text/tana-jogi-ke-jogi-bhai.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_21">
+      <navLabel>
+        <text>आखिर सब हो माटो</text>
+      </navLabel>
+      <content src="text/akhira-saba-ho-mato.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_22">
+      <navLabel>
+        <text>हरिको केवल इच्छाले</text>
+      </navLabel>
+      <content src="text/hariko-kevala-ichchale.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_23">
+      <navLabel>
+        <text>राम-मन्दिरमा म श्याम देख्छु</text>
+      </navLabel>
+      <content src="text/rama-mandirama-ma-shyama-dekhchu.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_24">
+      <navLabel>
+        <text>बटुवा हौं हामी</text>
+      </navLabel>
+      <content src="text/batuva-hau-hami.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_25">
+      <navLabel>
+        <text>दाजु र भाइ पर्णकुटीमा आए</text>
+      </navLabel>
+      <content src="text/daju-ra-bhai-parnakutima-ae.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_26">
+      <navLabel>
+        <text>चिनिनँ मैले आफूलाइ</text>
+      </navLabel>
+      <content src="text/chinina-maile-aphulai.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_27">
+      <navLabel>
+        <text>या त मर घरकै नालमा</text>
+      </navLabel>
+      <content src="text/ya-ta-mara-gharakai-nalama.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_28">
+      <navLabel>
+        <text>हरिमय यो संसार</text>
+      </navLabel>
+      <content src="text/harimaya-yo-sansara.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_29">
+      <navLabel>
+        <text>मन भजनतिर लाऊँ</text>
+      </navLabel>
+      <content src="text/mana-bhajanatira-lau.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_30">
+      <navLabel>
+        <text>मूठी कसी यो जगमा आयौ</text>
+      </navLabel>
+      <content src="text/muthi-kasi-yo-jagama-ayau.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_31">
+      <navLabel>
+        <text>घट घट अंतर्यामी !</text>
+      </navLabel>
+      <content src="text/ghata-ghata-antaryami.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_32">
+      <navLabel>
+        <text>जान्छु आफ्नै देश</text>
+      </navLabel>
+      <content src="text/janchu-aphnai-desha.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_33">
+      <navLabel>
+        <text>भवसागरको नाउ के हो ?</text>
+      </navLabel>
+      <content src="text/bhavasagarako-nau-ke-ho.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_34">
+      <navLabel>
+        <text>आजै पुग्नुछ हरिको द्वार</text>
+      </navLabel>
+      <content src="text/ajai-pugnucha-hariko-dvara.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_35">
+      <navLabel>
+        <text>भन्दछ दुनियाँ “मेरो मेरो”</text>
+      </navLabel>
+      <content src="text/bhandacha-duniya-mero-mero.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_36">
+      <navLabel>
+        <text>रूप नै छैन जसको</text>
+      </navLabel>
+      <content src="text/rupa-nai-chaina-jasako.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_37">
+      <navLabel>
+        <text>प्रभुको कस्तो कारिगरी !</text>
+      </navLabel>
+      <content src="text/prabhuko-kasto-karigari.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_38">
+      <navLabel>
+        <text>शंभो ! चरण-शरण म आएँ</text>
+      </navLabel>
+      <content src="text/shambho-charana-sharana-ma-ae.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_39">
+      <navLabel>
+        <text>हरि भजे त तरिएला</text>
+      </navLabel>
+      <content src="text/hari-bhaje-ta-tariela.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_40">
+      <navLabel>
+        <text>वेदनाले जब दिल भरिएर आउँछ</text>
+      </navLabel>
+      <content src="text/vedanale-jaba-dila-bhariera-aucha.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_41">
+      <navLabel>
+        <text>तिम्रो मीठो मसिनो भुजा</text>
+      </navLabel>
+      <content src="text/timro-mitho-masino-bhuja.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_42">
+      <navLabel>
+        <text>एकै हो यो, त्यो</text>
+      </navLabel>
+      <content src="text/ekai-ho-yo-tyo.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_43">
+      <navLabel>
+        <text>पाउमा जब मन लाग्यो</text>
+      </navLabel>
+      <content src="text/pauma-jaba-mana-lagyo.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_44">
+      <navLabel>
+        <text>आओ मानवजातिहो !</text>
+      </navLabel>
+      <content src="text/ao-manavajatiho.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_45">
+      <navLabel>
+        <text>मनुवा ! मनमा हेर, बिचारी</text>
+      </navLabel>
+      <content src="text/manuva-manama-hera-bichari.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_46">
+      <navLabel>
+        <text>आखिर हरिको नाम</text>
+      </navLabel>
+      <content src="text/akhira-hariko-nama.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_47">
+      <navLabel>
+        <text>मुनियाँ ! यो पिंजरा तेरो ह्वैन</text>
+      </navLabel>
+      <content src="text/muniya-yo-pijara-tero-hvaina.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_48">
+      <navLabel>
+        <text>हरिको भक्ति गर्न नपाई</text>
+      </navLabel>
+      <content src="text/hariko-bhakti-garna-napai.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_49">
+      <navLabel>
+        <text>सब ईश्वरको हो इच्छा</text>
+      </navLabel>
+      <content src="text/saba-ishvarako-ho-ichcha.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_50">
+      <navLabel>
+        <text>ईश्वरको यो नासो</text>
+      </navLabel>
+      <content src="text/ishvarako-yo-naso.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_51">
+      <navLabel>
+        <text>उत्तम भजन कुन हो ?</text>
+      </navLabel>
+      <content src="text/uttama-bhajana-kuna-ho.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_52">
+      <navLabel>
+        <text>माथि एउटा राजा छन्</text>
+      </navLabel>
+      <content src="text/mathi-euta-raja-chan.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_53">
+      <navLabel>
+        <text>भक्ति हुनुपर्छ अपार</text>
+      </navLabel>
+      <content src="text/bhakti-hunuparcha-apara.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_54">
+      <navLabel>
+        <text>हरिको दर्शन गर्दैन भने</text>
+      </navLabel>
+      <content src="text/hariko-darshana-gardaina-bhane.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_55">
+      <navLabel>
+        <text>आँसु बहाएँ चरणमा</text>
+      </navLabel>
+      <content src="text/asu-bahae-charanama.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_56">
+      <navLabel>
+        <text>म हुँ चरणकी दासी</text>
+      </navLabel>
+      <content src="text/ma-hu-charanaki-dasi.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_57">
+      <navLabel>
+        <text>जाऊँ कहाँ ? म मार्ग भुलेकी यात्री</text>
+      </navLabel>
+      <content src="text/jau-kaha-ma-marga-bhuleki-yatri.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_58">
+      <navLabel>
+        <text>मानसपूजा गर्छु प्रभुको</text>
+      </navLabel>
+      <content src="text/manasapuja-garchu-prabhuko.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_59">
+      <navLabel>
+        <text>सर्प जस्तै बग्छौं हामी</text>
+      </navLabel>
+      <content src="text/sarpa-jastai-bagchau-hami.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_60">
+      <navLabel>
+        <text>भौतिकवादका खियाहरु छन्</text>
+      </navLabel>
+      <content src="text/bhautikavadaka-khiyaharu-chan.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_61">
+      <navLabel>
+        <text>मानवी देह धोत्रो रूख हो</text>
+      </navLabel>
+      <content src="text/manavi-deha-dhotro-rukha-ho.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_62">
+      <navLabel>
+        <text>मेरो मन रम्यो राममा</text>
+      </navLabel>
+      <content src="text/mero-mana-ramyo-ramama.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_63">
+      <navLabel>
+        <text>आँखामा छ जालो</text>
+      </navLabel>
+      <content src="text/akhama-cha-jalo.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_64">
+      <navLabel>
+        <text>प्रभुजी, नास्तिकलाइ आस्तिक पार</text>
+      </navLabel>
+      <content src="text/prabhuji-nastikalai-astika-para.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_65">
+      <navLabel>
+        <text>कसरी मासु खानु !</text>
+      </navLabel>
+      <content src="text/kasari-masu-khanu.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_66">
+      <navLabel>
+        <text>पाप कल्मष कत्ति छैन</text>
+      </navLabel>
+      <content src="text/papa-kalmasha-katti-chaina.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_67">
+      <navLabel>
+        <text>चढ्नुछ सगरमाथा</text>
+      </navLabel>
+      <content src="text/chadhnucha-sagaramatha.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_68">
+      <navLabel>
+        <text>नयन-डुंगा टलपल गर्छ</text>
+      </navLabel>
+      <content src="text/nayana-dunga-talapala-garcha.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_69">
+      <navLabel>
+        <text>कलियुगमा भक्ति ठूलो आधार</text>
+      </navLabel>
+      <content src="text/kaliyugama-bhakti-thulo-adhara.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_70">
+      <navLabel>
+        <text>कमल जस्तो हुनुपर्छ</text>
+      </navLabel>
+      <content src="text/kamala-jasto-hunuparcha.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_71">
+      <navLabel>
+        <text>हेरन साथी, आफ्नै मन्दिरभित्र</text>
+      </navLabel>
+      <content src="text/herana-sathi-aphnai-mandirabhitra.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_72">
+      <navLabel>
+        <text>मनुजाकारको सानो माछा !</text>
+      </navLabel>
+      <content src="text/manujakarako-sano-macha.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_73">
+      <navLabel>
+        <text>नाथ ! कति बोकूँ यो कंकाल ?</text>
+      </navLabel>
+      <content src="text/natha-kati-boku-yo-kankala.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_74">
+      <navLabel>
+        <text>पृथ्वीचक्र घुमिरहँदी छन्</text>
+      </navLabel>
+      <content src="text/prrithvichakra-ghumirahadi-chan.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_75">
+      <navLabel>
+        <text>मनुजदेह हो गुण्टा</text>
+      </navLabel>
+      <content src="text/manujadeha-ho-gunta.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_76">
+      <navLabel>
+        <text>हरिभजन हो पंचामृत</text>
+      </navLabel>
+      <content src="text/haribhajana-ho-panchamrrita.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_77">
+      <navLabel>
+        <text>विषय वासनाको लिसोमाथि</text>
+      </navLabel>
+      <content src="text/vishaya-vasanako-lisomathi.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_78">
+      <navLabel>
+        <text>रिंगटेपींग स्वर्ग, नरक</text>
+      </navLabel>
+      <content src="text/rigatepiga-svarga-naraka.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_79">
+      <navLabel>
+        <text>साथी छैनन् कोही</text>
+      </navLabel>
+      <content src="text/sathi-chainan-kohi.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_80">
+      <navLabel>
+        <text>कबूल थियो भजनको</text>
+      </navLabel>
+      <content src="text/kabula-thiyo-bhajanako.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_81">
+      <navLabel>
+        <text>गुरु यहाँ कोही छैनन्</text>
+      </navLabel>
+      <content src="text/guru-yaha-kohi-chainan.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_82">
+      <navLabel>
+        <text>हरिको नाम जप भाइ</text>
+      </navLabel>
+      <content src="text/hariko-nama-japa-bhai.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_83">
+      <navLabel>
+        <text>हरि हुन् ठूला सूत्रधार</text>
+      </navLabel>
+      <content src="text/hari-hun-thula-sutradhara.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_84">
+      <navLabel>
+        <text>हामी उनैका सृष्टि हौं</text>
+      </navLabel>
+      <content src="text/hami-unaika-srrishti-hau.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_85">
+      <navLabel>
+        <text>हरि, भजनले खुशी हुन्छन्</text>
+      </navLabel>
+      <content src="text/hari-bhajanale-khushi-hunchan.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_86">
+      <navLabel>
+        <text>आउँछु प्रभुको द्वार</text>
+      </navLabel>
+      <content src="text/auchu-prabhuko-dvara.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_87">
+      <navLabel>
+        <text>मेरो प्राण छुटोस् !</text>
+      </navLabel>
+      <content src="text/mero-prana-chutos.xhtml"/>
+    </navPoint>
+  </navMap>
+</ncx>
